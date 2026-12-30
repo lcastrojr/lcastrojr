@@ -21,8 +21,8 @@ I'm currently seeking software engineering and cybersecurity internship opportun
 | [Linux Kernel Character Device Driver](https://lcastrojr.github.io/#projects) | Implemented a rock-paper-scissors character device, session memory management, and kernel mutex synchronization. |
 | [Linux Kernel Mailbox & Hospital ER Simulation](https://lcastrojr.github.io/#projects) | Built kernel mailbox system calls and a multithreaded ER simulation using mutexes and condition variables. |
 | [Interactive Linux Shell](https://lcastrojr.github.io/#projects) | Developed a C shell with command execution, persistent history, built-ins, and process information retrieval. |
-| [Crop Irrigation Scheduler](https://github.com/lcastrojr/crop-irrigation-scheduler) | Priority-based scheduling with mergeable heaps and configurable priority rules. |
-| [Hash Table Cache](https://github.com/lcastrojr/hash-table-cache) | Implemented open addressing, collision handling, and incremental rehashing. |
+| [Crop Irrigation Scheduler](https://lcastrojr.github.io/#projects) | Priority-based scheduling with mergeable heaps and configurable priority rules. |
+| [Hash Table Cache](https://lcastrojr.github.io/#projects) | Implemented open addressing, collision handling, and incremental rehashing. |
 
 ## Currently learning
 
