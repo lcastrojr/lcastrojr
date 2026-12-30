@@ -22,6 +22,9 @@ I'm currently seeking software engineering and cybersecurity internship opportun
 | [Linux Kernel Mailbox & Hospital ER Simulation](https://github.com/lcastrojr/linux-kernel-mailbox) | Built kernel mailbox system calls and a multithreaded ER simulation using mutexes and condition variables. |
 | [Linux Shell in C](https://github.com/lcastrojr/linux-shell-in-c) | Developed a C shell with command execution, file-backed command logging, built-ins, and process information retrieval. |
 | [ARM CPU & Cache Simulator (C++)](https://lcastrojr.github.io/#arm-cpu-cache-simulator) | Academic simulation project exploring instruction execution, processor performance, and cache memory. |
+| [Crop Irrigation Scheduler](https://lcastrojr.github.io/#crop-irrigation-scheduler) | Applied C++ and priority-queue concepts to a scheduling problem. |
+| [Hash Table Cache](https://lcastrojr.github.io/#hash-table-cache) | Practiced C++ hash tables, record lookup, and data structure testing. |
+| [Book Search Tree](https://lcastrojr.github.io/#book-search-tree) | Practiced C++ tree-based data structures, searching, and testing. |
 
 ## Currently learning
 
