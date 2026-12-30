@@ -21,6 +21,7 @@ I'm currently seeking software engineering and cybersecurity internship opportun
 | [Rock-Paper-Scissors Linux Kernel Module](https://github.com/lcastrojr/linux-rps-kernel-module) | Implemented a rock-paper-scissors character device, session memory management, and kernel mutex synchronization. |
 | [Linux Kernel Mailbox & Hospital ER Simulation](https://github.com/lcastrojr/linux-kernel-mailbox) | Built kernel mailbox system calls and a multithreaded ER simulation using mutexes and condition variables. |
 | [Linux Shell in C](https://github.com/lcastrojr/linux-shell-in-c) | Developed a C shell with command execution, file-backed command logging, built-ins, and process information retrieval. |
+| [ARM CPU & Cache Simulator (C++)](https://lcastrojr.github.io/#arm-cpu-cache-simulator) | Academic simulation project exploring instruction execution, processor performance, and cache memory. |
 
 ## Currently learning
 
