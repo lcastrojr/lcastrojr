@@ -18,11 +18,9 @@ I'm currently seeking software engineering and cybersecurity internship opportun
 | Project | Description |
 | --- | --- |
 | [Internal Security Audit — Botium Toys](https://lcastrojr.github.io/#botium-toys-audit) | Simulated audit assessing 14 security controls and 12 compliance practices; documented findings and prioritized remediation recommendations. |
-| [Linux Kernel Character Device Driver](https://lcastrojr.github.io/#projects) | Implemented a rock-paper-scissors character device, session memory management, and kernel mutex synchronization. |
-| [Linux Kernel Mailbox & Hospital ER Simulation](https://lcastrojr.github.io/#projects) | Built kernel mailbox system calls and a multithreaded ER simulation using mutexes and condition variables. |
-| [Interactive Linux Shell](https://lcastrojr.github.io/#projects) | Developed a C shell with command execution, persistent history, built-ins, and process information retrieval. |
-| [Crop Irrigation Scheduler](https://lcastrojr.github.io/#projects) | Priority-based scheduling with mergeable heaps and configurable priority rules. |
-| [Hash Table Cache](https://lcastrojr.github.io/#projects) | Implemented open addressing, collision handling, and incremental rehashing. |
+| [Rock-Paper-Scissors Linux Kernel Module](https://github.com/lcastrojr/linux-rps-kernel-module) | Implemented a rock-paper-scissors character device, session memory management, and kernel mutex synchronization. |
+| [Linux Kernel Mailbox & Hospital ER Simulation](https://github.com/lcastrojr/linux-kernel-mailbox) | Built kernel mailbox system calls and a multithreaded ER simulation using mutexes and condition variables. |
+| [Linux Shell in C](https://github.com/lcastrojr/linux-shell-in-c) | Developed a C shell with command execution, file-backed command logging, built-ins, and process information retrieval. |
 
 ## Currently learning
 
